@@ -1,0 +1,46 @@
+# Python / OS / editors
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# LaTeX build output (sotopia_tom/report_latex)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Final report lives elsewhere
+/report/
+
+# Superseded scripts and figures, kept locally only
+/pisas/_archive/
+
+# ---- Raw experiment outputs: kept on disk / cluster, not in git (~530 MB) ----
+# PiSAs: per-run pipeline + evaluation JSON, token usage, run logs.
+# Kept: SUMMARY.md / USAGE.md per cell, compare/ (compare.json, COMPARE.md, figures).
+/pisas/**/meeting_allocation/
+/pisas/**/usage/
+/pisas/**/logs/
+/pisas/artifact_corruption/usage_analysis/
+
+# Sotopia-ToM: episode logs/transcripts, per-episode judge output, SLURM logs.
+# Kept: summary markdown (listed by name: git matches case-insensitively on macOS), rows.json, figures.
+/sotopia_tom/outputs/**
+!/sotopia_tom/outputs/**/
+!/sotopia_tom/outputs/**/SUMMARY.md
+!/sotopia_tom/outputs/**/POOLED.md
+!/sotopia_tom/outputs/**/OVERVIEW.md
+!/sotopia_tom/outputs/**/METRICS.md
+!/sotopia_tom/outputs/**/CROSS_SCENARIO_TABLES.md
+!/sotopia_tom/outputs/**/JUDGE_AGREEMENT.md
+!/sotopia_tom/outputs/**/rows.json
+!/sotopia_tom/outputs/**/*.png
+/sotopia_tom/report_latex/
